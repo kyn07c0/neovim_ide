@@ -34,7 +34,7 @@ return {
 		vim.api.nvim_create_autocmd("User", {
 			pattern = "LazyGitUpdate",
 			callback = function()
-				require("gitsigns").refresh()
+				require("plugins.tools.gitsigns").refresh()
 			end,
 		})
 
@@ -42,7 +42,7 @@ return {
 		vim.api.nvim_create_autocmd("User", {
 			pattern = "LazyGitUpdate",
 			callback = function()
-				require("gitsigns").refresh()
+				require("plugins.tools.gitsigns").refresh()
 
 				-- Обновляем neo-tree
 				vim.defer_fn(function()
