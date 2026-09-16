@@ -234,19 +234,7 @@ function M.toggle_header_source()
 
 		if new_ext == ".h" or new_ext == ".hpp" or new_ext == ".hh" then
 			local guard = base_name:upper():gsub("%.", "_") .. "_H"
-			local header_template = string.format(
-				[[
-#ifndef %s
-#define %s
-
-// Объявления
-
-#endif // %s
-]],
-				guard,
-				guard,
-				guard
-			)
+			local header_template = string.format(guard, guard, guard)
 
 			vim.api.nvim_buf_set_lines(0, 0, -1, false, vim.split(header_template, "\n"))
 		end

@@ -2,7 +2,7 @@
 
 return {
 	-- Поиск символов, референсов, файлов, git
-	require("plugins.navigation.telescope"),
+	require("plugins.navigation.telescope-config"),
 	-- Кэширование результатов поиска
 	require("plugins.navigation.telescope-frecency"),
 	-- Файловый менеджер

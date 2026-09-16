@@ -53,10 +53,6 @@ return {
 				parameter = "Parameter",
 				return_type = "Return type",
 			},
-
-			-- Автоматическая генерация при определённых условиях (опционально)
-			-- enabled = true,
-			-- place_after_comment = true,
 		})
 
 		-- Дополнительные клавиши

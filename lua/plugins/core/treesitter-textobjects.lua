@@ -67,8 +67,5 @@ return {
 
 	config = function(_, opts)
 		require("nvim-treesitter-textobjects").setup(opts)
-
-		-- Опционально: если хочешь repeatable с ; / , — используй nvim-next позже
-		-- Пока оставляем базовые движения (]f [f и т.д.)
 	end,
 }
