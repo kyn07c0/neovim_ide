@@ -2,13 +2,13 @@
 
 local function setup_indent_highlight()
 	local colors = {
-		red = "#E06C75",
-		yellow = "#E5C07B",
-		blue = "#61AFEF",
-		orange = "#D19A66",
-		green = "#98C379",
-		violet = "#C678DD",
-		cyan = "#56B6C2",
+		red = "#f38ba8", -- Catppuccin red
+		yellow = "#f9e2af", -- Catppuccin yellow
+		blue = "#89b4fa", -- Catppuccin blue
+		orange = "#fab387", -- Catppuccin peach
+		green = "#a6e3a1", -- Catppuccin green
+		violet = "#cba6f7", -- Catppuccin mauve
+		cyan = "#89dceb", -- Catppuccin sky
 	}
 
 	vim.api.nvim_set_hl(0, "RainbowRed", { fg = colors.red })

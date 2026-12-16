@@ -1,14 +1,13 @@
 -- Вертикальные линии для уровней отступов (indent guides)
-
 return {
 	"lukas-reineke/indent-blankline.nvim",
 	event = "VeryLazy",
 	config = function()
 		local ibl = require("ibl")
-
-		-- Цвета из палитры Kanagawa
-		local indent_fg = "#363646" -- sumiInk4: едва заметный на фоне #1F1F28
-		local scope_fg = "#7E9CD8" -- crystalBlue: подсветка текущего контекста
+		-- Цвета из палитры Catppuccin (mocha)
+		-- Для других вкусов (latte, frappe, macchiato) цвета будут другими
+		local indent_fg = "#45475A" -- Surface0
+		local scope_fg = "#CBA6F7" -- Lavender (для подсветки текущего контекста)
 
 		-- Настраиваем highlight-группы ДО вызова setup
 		vim.api.nvim_set_hl(0, "IblIndent", { fg = indent_fg, nocombine = true })
@@ -22,11 +21,11 @@ return {
 				highlight = "IblIndent",
 			},
 			scope = {
-				enabled = true, -- включаем подсветку текущего контекста
+				enabled = true,
 				char = "▎",
 				highlight = "IblScope",
-				show_start = false, -- не рисуем линию на открывающей скобке
-				show_end = false, -- не рисуем линию на закрывающей скобке
+				show_start = false,
+				show_end = false,
 			},
 			whitespace = {
 				highlight = "IblWhitespace",

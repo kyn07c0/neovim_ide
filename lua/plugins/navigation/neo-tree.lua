@@ -5,9 +5,9 @@ return {
 	branch = "v3.x",
 	dependencies = {
 		"nvim-lua/plenary.nvim",
-		"nvim-tree/nvim-web-devicons", -- иконки
+		"nvim-tree/nvim-web-devicons",
 		"MunifTanjim/nui.nvim",
-		"3rd/image.nvim", -- preview изображений (опционально)
+		"3rd/image.nvim",
 	},
 	cmd = { "Neotree", "NeoTreeShow", "NeoTreeFocus" },
 	keys = {
@@ -203,6 +203,10 @@ return {
 					},
 					highlight = "NeoTreeDiagnostic",
 				},
+				file_icon = {
+					enabled = true,
+					-- Автоматически определять иконки через nvim-web-devicons
+				},
 			},
 
 			window = {
@@ -257,7 +261,7 @@ return {
 				},
 				-- Обновление при возвращении фокуса в nvim
 				{
-					event = "vim_resume", -- или "FocusGained"
+					event = "vim_resume",
 					handler = function()
 						require("neo-tree.sources.manager").refresh("filesystem")
 					end,

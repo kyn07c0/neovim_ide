@@ -137,13 +137,20 @@ return {
 		---Получает директорию сборки
 		local function get_build_dir(preset)
 			local ok_cmake2, cmake = pcall(require, "cmake-tools")
+			local dir = nil
+
 			if ok_cmake2 and cmake.get_build_directory then
-				local dir = cmake.get_build_directory()
-				if dir and dir ~= "" then
-					return tostring(dir)
+				local raw_dir = cmake.get_build_directory()
+				if raw_dir and raw_dir ~= "" then
+					dir = tostring(raw_dir)
 				end
 			end
-			return vim.fn.getcwd() .. "/build/" .. (preset or "debug")
+
+			if not dir or dir == "" then
+				dir = vim.fn.getcwd() .. "/build/" .. (preset or "debug")
+			end
+
+			return dir
 		end
 
 		---Проверяет, является ли файл исполняемым

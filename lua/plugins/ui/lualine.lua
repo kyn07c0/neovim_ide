@@ -1,19 +1,19 @@
 -- Статусная строка lualine
-
 return {
 	{
 		"nvim-lualine/lualine.nvim",
 		dependencies = {
 			"nvim-tree/nvim-web-devicons",
-			"rebelot/kanagawa.nvim",
+			"catppuccin/nvim",
 		},
+		after = "catppuccin",
 		config = function()
 			require("lualine").setup({
 				options = {
 					icons_enabled = true,
-					theme = "kanagawa",
-					component_separators = { left = "", right = "" },
-					section_separators = { left = "", right = "" },
+					theme = "catppuccin",
+					component_separators = { left = "", right = "" },
+					section_separators = { left = "", right = "" },
 					disabled_filetypes = {
 						statusline = {},
 						winbar = {},
@@ -47,9 +47,9 @@ return {
 							"diagnostics",
 							sources = { "nvim_diagnostic" },
 							symbols = {
-								error = " ",
-								warn = " ",
-								info = " ",
+								error = " ",
+								warn = " ",
+								info = " ",
 								hint = "󰌵 ",
 							},
 						},

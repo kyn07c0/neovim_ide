@@ -24,6 +24,9 @@ vim.g.lspconfig_nvim_0_11 = true
 -- Настройка для более плавного скроллинга
 vim.opt.smoothscroll = true
 
+-- Включение общего буфера обмена
+vim.opt.clipboard = "unnamedplus"
+
 -- Проверка наличия termguicolors
 if vim.fn.has("termguicolors") == 1 then
 	vim.opt.termguicolors = true
